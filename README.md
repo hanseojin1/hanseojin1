@@ -1,18 +1,20 @@
-# Hi, I'm Seo Jin Hahn
+# Hi, I'm Seo Jin Hahn (한서진)
 
 Undergraduate student in **Industrial Engineering** at the **University of Suwon**, exploring the intersection of **Human-Computer Interaction (HCI)**, **Human-Centered AI**, and **Data Science**.
 
+- **Academic Homepage:** [hanseojin1.github.io](https://hanseojin1.github.io) ([한국어](https://hanseojin1.github.io/?lang=ko))
+- **CV:** [Curriculum Vitae (PDF)](https://hanseojin1.github.io/CV.pdf)
+- **Email:** [hanseojin129@gmail.com](mailto:hanseojin129@gmail.com)
 - **Research Interests:** Human-Centered AI · Human-AI Collaboration · Ergonomics & Spatial Interaction · Quantitative User Modeling & Applied Statistics
-- **Academic Homepage:** [hanseojin1.github.io](https://hanseojin1.github.io)
-- **Background:** Interdisciplinary trajectory spanning **Life Sciences** (empirical field research & specimen database curation) and **Industrial Engineering** (applied statistics, optimization, discrete-event simulation, and software prototyping)
 
 ---
 
-### Research & Engineering Focus
+### Research & Academic Profile
 
-- Designing and evaluating **human-centered interactive systems** with quantitative rigor (controlled user studies, statistical modeling, workload & performance analysis)
-- Bridging **empirical observation of real-world workflows** with **AI/software prototyping**
-- Building reproducible research artifacts, clean analytical notebooks, and open-source tools
+- **University of Suwon** — B.S. in Industrial Engineering *(Mar 2026 – Present · GPA 4.17 / 4.50)*
+- **Woosuk University** — Undergraduate Coursework in Life Sciences *(Mar 2020 – Feb 2026 · GPA 4.37 / 4.50)*
+- **Undergraduate Research Assistant** — Cnidaria Bioresources Bank of Korea *(Jul 2020 – Dec 2021 · Advisor: Prof. Sung-jin Hwang)*
+- Bridging **empirical observation of real-world workflows** with **quantitative modeling, statistical evaluation, and software/AI prototyping**
 
 ---
 
@@ -26,8 +28,8 @@ Undergraduate student in **Industrial Engineering** at the **University of Suwon
 
 ### Highlighted Work & Repositories
 
-- **[hanseojin1.github.io](https://github.com/hanseojin1/hanseojin1.github.io)** — Personal academic homepage & research portfolio
-- *Upcoming public project repositories (in preparation):* Machine Learning classification experiments, Flask + MySQL web application, and HCI/AI interactive prototypes
+- **[hanseojin1.github.io](https://github.com/hanseojin1/hanseojin1.github.io)** — Bilingual (EN/KR) academic homepage, research portfolio, and CV
+- *Upcoming public project repositories (in preparation):* Handwriting classification experiments, Flask + MySQL web application, and HCI/AI interactive prototypes
 
 ---
 
