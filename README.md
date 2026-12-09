@@ -1,10 +1,10 @@
-### 👋 Hi, I'm @hanseojin1
+### Hi, I'm Seo Jin Hahn (`@hanseojin1`)
 
-- 🌱 I'm **Seo Jin Hahn (한서진)**, an undergraduate student in **Industrial Engineering** at the **University of Suwon**
-- 👀 I'm interested in **Human-Computer Interaction (HCI)**, **Human-Centered AI**, **Ergonomics**, and **Data Science**
-- 🔬 Previously an undergraduate research assistant at the **Cnidaria Bioresources Bank of Korea** (Woosuk Univ., 2020–2021)
-- 📫 Learn more on my [website](https://hanseojin1.github.io) ([한국어](https://hanseojin1.github.io/?lang=ko)), view my [CV](https://hanseojin1.github.io/CV.pdf), or contact me at [hanseojin129@gmail.com](mailto:hanseojin129@gmail.com)
+- Undergraduate student in **Industrial Engineering** at the **University of Suwon**
+- Research interests: **Human-Computer Interaction (HCI)**, **Human-Centered AI**, **Ergonomics**, and **Data Science**
+- Explore my [website](https://seojinhahn.vercel.app), [CV](https://seojinhahn.vercel.app/CV.pdf), and [LinkedIn](https://www.linkedin.com/in/seojinhahn)
 
-[![Website](https://img.shields.io/badge/Website-hanseojin1.github.io-ffc651?style=flat-square&logo=googlechrome&logoColor=4a3500)](https://hanseojin1.github.io)
-[![CV](https://img.shields.io/badge/CV-PDF-ececec?style=flat-square&logo=adobeacrobatreader&logoColor=2f2f2f)](https://hanseojin1.github.io/CV.pdf)
-[![Email](https://img.shields.io/badge/Email-hanseojin129%40gmail.com-2f2f2f?style=flat-square&logo=gmail&logoColor=white)](mailto:hanseojin129@gmail.com)
+[![Website](https://img.shields.io/badge/Website-seojinhahn.vercel.app-1d4e5f?style=flat-square&logo=vercel&logoColor=white)](https://seojinhahn.vercel.app)
+[![CV](https://img.shields.io/badge/CV-PDF-ececec?style=flat-square&logo=adobeacrobatreader&logoColor=2f2f2f)](https://seojinhahn.vercel.app/CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-seojinhahn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seojinhahn)
+[![Email](https://img.shields.io/badge/Email-Contact-2f2f2f?style=flat-square&logo=gmail&logoColor=white)](mailto:hanseojin129@gmail.com)
